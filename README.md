@@ -1911,7 +1911,7 @@ Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed re
 
 ## Contributing
 
-Contributions are welcome! Please ensure tests pass and code follows the project style (Laravel Pint).
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, the checks a pull request needs and how releases work.
 
 This project uses [conventional commits](https://www.conventionalcommits.org/) for automatic versioning:
 
